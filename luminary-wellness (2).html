@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Luminary — Premium Personal Growth & Mental Wellness platform."
+    />
+    <meta property="og:title" content="Luminary — Grow. Heal. Thrive." />
+    <meta property="og:type" content="website" />
+    <title>Luminary — Grow. Heal. Thrive.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loader" class="loader">
+      <div class="loader-inner">
+        <div class="loader-logo">
+          <span class="loader-icon">◈</span
+          ><span class="loader-text">Luminary</span>
+        </div>
+        <div class="loader-bar"><div class="loader-progress"></div></div>
+      </div>
+    </div>
+
+    <div id="scrollProgress" class="scroll-progress"></div>
+    <div id="cursor" class="cursor"></div>
+    <div id="cursorDot" class="cursor-dot"></div>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" id="announcementBar">
+      <div class="announcement-inner">
+        <span class="announcement-icon">✦</span>
+        <p>
+          Begin your transformation —
+          <strong>Free 30-day trial</strong> available now
+        </p>
+        <a href="#book" class="announcement-cta"
+          >Start Free <i class="bi bi-arrow-right"></i
+        ></a>
+        <button class="announcement-close" id="closeAnnouncement">
+          <i class="bi bi-x"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <img
+            src="images/luminary_logo_400x300 (1).png"
+            alt="Luminary Logo"
+            class="logo-img"
+          />
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li>
+            <a href="#about" class="nav-link"
+              ><i class="bi bi-heart-pulse"></i> About</a
+            >
+          </li>
+          <li>
+            <a href="#services" class="nav-link"
+              ><i class="bi bi-grid-1x2"></i> Services</a
+            >
+          </li>
+          <li>
+            <a href="#programs" class="nav-link"
+              ><i class="bi bi-layers"></i> Programs</a
+            >
+          </li>
+          <li>
+            <a href="#insights" class="nav-link"
+              ><i class="bi bi-journal-text"></i> Insights</a
+            >
+          </li>
+          <li>
+            <a href="#testimonials" class="nav-link"
+              ><i class="bi bi-chat-quote"></i> Stories</a
+            >
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#book" class="btn btn-nav"
+            >Begin Journey <i class="bi bi-arrow-up-right"></i
+          ></a>
+          <button class="hamburger" id="hamburger" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+      </div>
+      <div class="hero-container">
+        <div class="hero-left">
+          <div class="hero-badge reveal-up">
+            <span class="badge-dot"></span
+            ><span>Trusted by 50,000+ souls worldwide</span>
+          </div>
+          <h1 class="hero-heading reveal-up">
+            Your Mind Is<br />
+            <em class="hero-gradient-text">Your Greatest</em><br />
+            <span class="hero-outline-text">Asset</span>
+          </h1>
+          <p class="hero-subtitle reveal-up">
+            Unlock profound clarity, emotional resilience, and unstoppable
+            growth with Luminary's premium wellness ecosystem — designed for
+            high-achievers ready to transform.
+          </p>
+          <div class="hero-actions reveal-up">
+            <a href="#book" class="btn btn-primary"
+              ><span>Start Your Journey</span
+              ><i class="bi bi-arrow-right-circle-fill"></i
+            ></a>
+            <a href="#programs" class="btn btn-ghost"
+              ><i class="bi bi-play-circle"></i><span>Explore Programs</span></a
+            >
+          </div>
+          <div class="hero-trust reveal-up">
+            <div class="trust-item">
+              <i class="bi bi-shield-fill"></i><span>Evidence-Based</span>
+            </div>
+            <div class="trust-item">
+              <i class="bi bi-star-fill"></i><span>4.9/5 Rating</span>
+            </div>
+            <div class="trust-item">
+              <i class="bi bi-award"></i><span>Certified Experts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right reveal-up">
+          <div class="hero-dashboard">
+            <!-- Row 1: Two mini cards side by side -->
+            <div class="dashboard-top-row">
+              <div class="dashboard-card dashboard-mini glass-card">
+                <i class="bi bi-moon-stars-fill dc-icon"></i>
+                <div>
+                  <div class="dc-mini-label">Sleep Quality</div>
+                  <div class="dc-mini-val">Deep Rest ✦</div>
+                </div>
+              </div>
+              <div class="dashboard-card dashboard-mini glass-card">
+                <i class="bi bi-heart-pulse-fill dc-icon pulse-icon"></i>
+                <div>
+                  <div class="dc-mini-label">Heart Rate</div>
+                  <div class="dc-mini-val">68 bpm ♥</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Row 2: Main wellness card -->
+            <div class="dashboard-card dashboard-main glass-card">
+              <div class="dc-header">
+                <span class="dc-dot green"></span
+                ><span class="dc-dot yellow"></span
+                ><span class="dc-dot red"></span>
+                <span class="dc-title">Wellness Score</span>
+              </div>
+              <div class="dc-score">
+                <div class="score-circle">
+                  <svg viewBox="0 0 120 120" class="score-svg">
+                    <defs>
+                      <linearGradient
+                        id="scoreGrad"
+                        x1="0%"
+                        y1="0%"
+                        x2="100%"
+                        y2="0%"
+                      >
+                        <stop offset="0%" stop-color="#99E2B4" />
+                        <stop offset="100%" stop-color="#036666" />
+                      </linearGradient>
+                    </defs>
+                    <circle cx="60" cy="60" r="52" class="score-track" />
+                    <circle cx="60" cy="60" r="52" class="score-fill" />
+                  </svg>
+                  <div class="score-num">87</div>
+                  <div class="score-label">Optimal</div>
+                </div>
+                <div class="score-stats">
+                  <div class="stat-row">
+                    <span>Clarity</span>
+                    <div class="stat-bar">
+                      <div class="stat-fill" style="width: 92%"></div>
+                    </div>
+                    <span>92</span>
+                  </div>
+                  <div class="stat-row">
+                    <span>Energy</span>
+                    <div class="stat-bar">
+                      <div class="stat-fill" style="width: 78%"></div>
+                    </div>
+                    <span>78</span>
+                  </div>
+                  <div class="stat-row">
+                    <span>Focus</span>
+                    <div class="stat-bar">
+                      <div class="stat-fill" style="width: 88%"></div>
+                    </div>
+                    <span>88</span>
+                  </div>
+                  <div class="stat-row">
+                    <span>Balance</span>
+                    <div class="stat-bar">
+                      <div class="stat-fill" style="width: 85%"></div>
+                    </div>
+                    <span>85</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Row 3: Streak card -->
+            <div class="dashboard-bottom-row">
+              <div class="dashboard-card dashboard-mini glass-card">
+                <i class="bi bi-lightning-charge-fill dc-icon"></i>
+                <div>
+                  <div class="dc-mini-label">Today's Streak</div>
+                  <div class="dc-mini-val">Day 42 🔥</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-circle-bg circle-1"></div>
+            <div class="hero-circle-bg circle-2"></div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"><div class="scroll-dot"></div></div>
+      </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="brands">
+      <div class="brands-container">
+        <p class="brands-label">Trusted & Featured In</p>
+        <div class="brands-track-wrapper">
+          <div class="brands-track">
+            <div class="brand-item"><i class="bi bi-newspaper"></i> Forbes</div>
+            <div class="brand-item">
+              <i class="bi bi-broadcast"></i> CNN Health
+            </div>
+            <div class="brand-item">
+              <i class="bi bi-journal-richtext"></i> Psychology Today
+            </div>
+            <div class="brand-item"><i class="bi bi-tv"></i> NBC Wellness</div>
+            <div class="brand-item">
+              <i class="bi bi-stars"></i> Mindful Mag
+            </div>
+            <div class="brand-item">
+              <i class="bi bi-globe2"></i> WHO Partner
+            </div>
+            <div class="brand-item">
+              <i class="bi bi-award-fill"></i> Inc. 500
+            </div>
+            <div class="brand-item"><i class="bi bi-newspaper"></i> Forbes</div>
+            <div class="brand-item">
+              <i class="bi bi-broadcast"></i> CNN Health
+            </div>
+            <div class="brand-item">
+              <i class="bi bi-journal-richtext"></i> Psychology Today
+            </div>
+            <div class="brand-item"><i class="bi bi-tv"></i> NBC Wellness</div>
+            <div class="brand-item">
+              <i class="bi bi-stars"></i> Mindful Mag
+            </div>
+            <div class="brand-item">
+              <i class="bi bi-globe2"></i> WHO Partner
+            </div>
+            <div class="brand-item">
+              <i class="bi bi-award-fill"></i> Inc. 500
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-left">
+            <div class="section-tag reveal-up">Our Story</div>
+            <h2 class="section-heading reveal-up">
+              We Believe in the<br /><em>Science of Thriving</em>
+            </h2>
+            <p class="section-body reveal-up">
+              Luminary was born from a simple truth: the mind, when nurtured
+              with intention, becomes humanity's most powerful instrument. We
+              blend cutting-edge neuroscience with ancient wisdom to guide you
+              toward a life of clarity, purpose, and profound inner peace.
+            </p>
+            <p class="section-body reveal-up">
+              Our team of certified psychologists, mindfulness masters, and
+              growth coaches have dedicated decades to perfecting a system that
+              doesn't just feel good — it fundamentally rewires your
+              relationship with yourself and the world.
+            </p>
+            <a href="#services" class="btn btn-primary reveal-up"
+              >Discover Our Approach <i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+          <div class="about-right">
+            <div class="stats-grid reveal-up">
+              <div class="stat-card glass-card">
+                <div class="stat-icon"><i class="bi bi-people-fill"></i></div>
+                <div class="stat-number" data-target="50000">0</div>
+                <div class="stat-suffix">+</div>
+                <div class="stat-label">Lives Transformed</div>
+              </div>
+              <div class="stat-card glass-card">
+                <div class="stat-icon"><i class="bi bi-trophy-fill"></i></div>
+                <div class="stat-number" data-target="98">0</div>
+                <div class="stat-suffix">%</div>
+                <div class="stat-label">Success Rate</div>
+              </div>
+              <div class="stat-card glass-card">
+                <div class="stat-icon">
+                  <i class="bi bi-calendar-check-fill"></i>
+                </div>
+                <div class="stat-number" data-target="12">0</div>
+                <div class="stat-suffix">+</div>
+                <div class="stat-label">Years of Excellence</div>
+              </div>
+              <div class="stat-card glass-card">
+                <div class="stat-icon"><i class="bi bi-star-fill"></i></div>
+                <div class="stat-number" data-target="200">0</div>
+                <div class="stat-suffix">+</div>
+                <div class="stat-label">Expert Coaches</div>
+              </div>
+            </div>
+            <div class="achievement-badges reveal-up">
+              <div class="badge-float badge-f1">
+                <i class="bi bi-patch-check-fill"></i> WHO Certified
+              </div>
+              <div class="badge-float badge-f2">
+                <i class="bi bi-award-fill"></i> Best Wellness App 2024
+              </div>
+              <div class="badge-float badge-f3">
+                <i class="bi bi-heart-fill"></i> Evidence-Based
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-tag">What We Offer</div>
+          <h2 class="section-heading">Premium Wellness <em>Services</em></h2>
+          <p class="section-sub">
+            Holistic, evidence-based programs crafted by world-class experts to
+            accelerate your transformation.
+          </p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card glass-card reveal-up" data-delay="0">
+            <div class="service-icon-wrap">
+              <i class="bi bi-person-arms-up"></i>
+            </div>
+            <h3>Personal Growth Coaching</h3>
+            <p>
+              One-on-one mentorship designed to shatter your limiting beliefs
+              and architect the life you've always envisioned.
+            </p>
+            <a href="#book" class="service-link"
+              >Explore <i class="bi bi-arrow-right"></i
+            ></a>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up" data-delay="100">
+            <div class="service-icon-wrap">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h3>Mental Wellness Programs</h3>
+            <p>
+              Science-backed protocols to reduce anxiety, build emotional
+              resilience, and cultivate lasting mental clarity.
+            </p>
+            <a href="#book" class="service-link"
+              >Explore <i class="bi bi-arrow-right"></i
+            ></a>
+            <div class="service-glow"></div>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up" data-delay="200">
+            <div class="service-icon-wrap">
+              <i class="bi bi-lightning-charge-fill"></i>
+            </div>
+            <h3>Productivity Mastery</h3>
+            <p>
+              Unlock peak performance states with neuroscience-driven focus
+              techniques and elite time architecture systems.
+            </p>
+            <a href="#book" class="service-link"
+              >Explore <i class="bi bi-arrow-right"></i
+            ></a>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up" data-delay="300">
+            <div class="service-icon-wrap">
+              <i class="bi bi-heart-pulse-fill"></i>
+            </div>
+            <h3>Emotional Balance</h3>
+            <p>
+              Master the art of emotional intelligence — navigate relationships,
+              stress, and life transitions with grace and power.
+            </p>
+            <a href="#book" class="service-link"
+              >Explore <i class="bi bi-arrow-right"></i
+            ></a>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up" data-delay="400">
+            <div class="service-icon-wrap">
+              <i class="bi bi-moon-stars-fill"></i>
+            </div>
+            <h3>Meditation Sessions</h3>
+            <p>
+              Guided by world-class mindfulness masters — from beginner
+              stillness to advanced transcendental practices.
+            </p>
+            <a href="#book" class="service-link"
+              >Explore <i class="bi bi-arrow-right"></i
+            ></a>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up" data-delay="500">
+            <div class="service-icon-wrap">
+              <i class="bi bi-compass-fill"></i>
+            </div>
+            <h3>Life Strategy Consulting</h3>
+            <p>
+              Define your north star, map your path, and execute with the
+              precision of a CEO guiding their most important company — you.
+            </p>
+            <a href="#book" class="service-link"
+              >Explore <i class="bi bi-arrow-right"></i
+            ></a>
+            <div class="service-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="programs" id="programs">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-tag">Signature Programs</div>
+          <h2 class="section-heading">Curated for <em>Transformation</em></h2>
+        </div>
+        <div class="bento-grid reveal-up">
+          <div class="bento-card bento-large glass-card">
+            <div class="bento-tag">Most Popular</div>
+            <div class="bento-icon"><i class="bi bi-infinity"></i></div>
+            <h3>The Infinite Mind Protocol</h3>
+            <p>
+              A 90-day intensive journey combining neuroscience, ancient wisdom,
+              and behavioral science to create permanent transformation in every
+              area of life.
+            </p>
+            <div class="bento-meta">
+              <span><i class="bi bi-clock"></i> 90 Days</span>
+              <span><i class="bi bi-people"></i> Private Cohort</span>
+              <span><i class="bi bi-star-fill"></i> 4.9</span>
+            </div>
+            <a href="#book" class="btn btn-primary">Enroll Now</a>
+            <div class="bento-bg-shape"></div>
+          </div>
+          <div class="bento-card bento-small glass-card">
+            <div class="bento-icon sm"><i class="bi bi-flower1"></i></div>
+            <h3>7-Day Mind Detox</h3>
+            <p>
+              A powerful reset to clear mental fog and rediscover your inner
+              calm.
+            </p>
+            <div class="bento-meta">
+              <span><i class="bi bi-clock"></i> 7 Days</span
+              ><span><i class="bi bi-star-fill"></i> 4.7</span>
+            </div>
+            <a href="#book" class="bento-link"
+              >Start Free <i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+          <div class="bento-card bento-small glass-card">
+            <div class="bento-icon"><i class="fa-solid fa-shield"></i></div>
+            <h3>Resilience Blueprint</h3>
+            <p>
+              Build unshakeable emotional armor through scientifically proven
+              techniques.
+            </p>
+            <div class="bento-meta">
+              <span><i class="bi bi-clock"></i> 30 Days</span
+              ><span><i class="bi bi-star-fill"></i> 4.8</span>
+            </div>
+            <a href="#book" class="bento-link"
+              >Learn More <i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+          <div class="bento-card bento-medium glass-card">
+            <div class="bento-icon sm"><i class="bi bi-sunrise-fill"></i></div>
+            <h3>Morning Mastery Ritual</h3>
+            <p>
+              Transform your first 60 minutes and command your entire day with
+              purpose, energy, and focused intention.
+            </p>
+            <div class="bento-meta">
+              <span><i class="bi bi-clock"></i> 21 Days</span
+              ><span><i class="bi bi-star-fill"></i> 4.8</span>
+            </div>
+            <a href="#book" class="bento-link"
+              >Explore <i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+          <div class="bento-card bento-small glass-card accent-card">
+            <div class="bento-icon sm"><i class="bi bi-gem"></i></div>
+            <h3>VIP 1:1 Coaching</h3>
+            <p>
+              Exclusive access to our master coaches for deeply personalized
+              transformation.
+            </p>
+            <div class="bento-meta">
+              <span><i class="bi bi-clock"></i> 60 Days</span
+              ><span><i class="bi bi-star-fill"></i> 5.0</span>
+            </div>
+            <a href="#book" class="bento-link"
+              >Apply Now <i class="bi bi-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-tag">Real Stories</div>
+          <h2 class="section-heading">Lives <em>Transformed</em></h2>
+          <p class="section-sub">
+            From skeptics to believers — here's what our community says.
+          </p>
+        </div>
+        <div class="testimonials-wrapper reveal-up">
+          <div class="testimonials-track" id="testimonialsTrack">
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <blockquote>
+                "Luminary didn't just change my morning routine — it rewired how
+                I experience life entirely. I'm calmer, sharper, and more
+                fulfilled than I've ever been."
+              </blockquote>
+              <div class="testi-author">
+                <div
+                  class="testi-avatar"
+                  style="background: linear-gradient(135deg, #99e2b4, #358f80)"
+                >
+                  SR
+                </div>
+                <div>
+                  <div class="testi-name">Sarah Rahman</div>
+                  <div class="testi-role">CEO, TechVentures</div>
+                </div>
+              </div>
+            </div>
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <blockquote>
+                "After 3 months with Luminary's Mental Wellness Program, my
+                anxiety dropped by 80%. I finally feel like myself again — the
+                version I always knew existed."
+              </blockquote>
+              <div class="testi-author">
+                <div
+                  class="testi-avatar"
+                  style="background: linear-gradient(135deg, #78c6a3, #036666)"
+                >
+                  MK
+                </div>
+                <div>
+                  <div class="testi-name">Marcus Klein</div>
+                  <div class="testi-role">Entrepreneur & Author</div>
+                </div>
+              </div>
+            </div>
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <blockquote>
+                "The Infinite Mind Protocol was the single greatest investment
+                I've made in myself. My productivity tripled and my
+                relationships have never been deeper."
+              </blockquote>
+              <div class="testi-author">
+                <div
+                  class="testi-avatar"
+                  style="background: linear-gradient(135deg, #56ab91, #14746f)"
+                >
+                  LA
+                </div>
+                <div>
+                  <div class="testi-name">Layla Al-Hassan</div>
+                  <div class="testi-role">Wellness Physician</div>
+                </div>
+              </div>
+            </div>
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <blockquote>
+                "I was burning out at 32. Luminary's coaches helped me rebuild
+                not just my habits, but my entire sense of identity. I'm now
+                thriving in every dimension."
+              </blockquote>
+              <div class="testi-author">
+                <div
+                  class="testi-avatar"
+                  style="background: linear-gradient(135deg, #88d4ab, #248277)"
+                >
+                  JP
+                </div>
+                <div>
+                  <div class="testi-name">James Park</div>
+                  <div class="testi-role">Creative Director</div>
+                </div>
+              </div>
+            </div>
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <blockquote>
+                "The meditation sessions alone are worth every penny. But paired
+                with the coaching? Life-altering. I recommend Luminary to every
+                high-achiever I know."
+              </blockquote>
+              <div class="testi-author">
+                <div
+                  class="testi-avatar"
+                  style="background: linear-gradient(135deg, #67b99a, #469d89)"
+                >
+                  NA
+                </div>
+                <div>
+                  <div class="testi-name">Nadia Aziz</div>
+                  <div class="testi-role">Olympic Athlete</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-controls">
+            <button class="testi-btn" id="testiPrev">
+              <i class="bi bi-arrow-left"></i>
+            </button>
+            <div class="testi-dots" id="testiDots"></div>
+            <button class="testi-btn" id="testiNext">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Insights -->
+    <section class="insights" id="insights">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-tag">Knowledge Hub</div>
+          <h2 class="section-heading">Wellness <em>Insights</em></h2>
+          <p class="section-sub">
+            Expert-curated articles to fuel your growth journey.
+          </p>
+        </div>
+        <div class="insights-grid reveal-up">
+          <article class="insight-card glass-card">
+            <div class="insight-img">
+              <div
+                class="insight-placeholder"
+                style="background: linear-gradient(135deg, #99e2b4, #14746f)"
+              >
+                <i class="bi bi-brain"></i>
+              </div>
+              <div class="insight-category">Neuroscience</div>
+            </div>
+            <div class="insight-body">
+              <div class="insight-meta">
+                <span><i class="bi bi-clock"></i> 6 min read</span
+                ><span><i class="bi bi-calendar"></i> Dec 2024</span>
+              </div>
+              <h3>How Neuroplasticity Can Rewire Your Brain for Success</h3>
+              <p>
+                Discover the science behind changing your neural pathways and
+                why it's never too late to transform your mind's architecture.
+              </p>
+              <a href="#" class="insight-link"
+                >Read Article <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+          <article class="insight-card glass-card">
+            <div class="insight-img">
+              <div
+                class="insight-placeholder"
+                style="background: linear-gradient(135deg, #56ab91, #036666)"
+              >
+                <i class="bi bi-moon-stars-fill"></i>
+              </div>
+              <div class="insight-category">Sleep Science</div>
+            </div>
+            <div class="insight-body">
+              <div class="insight-meta">
+                <span><i class="bi bi-clock"></i> 4 min read</span
+                ><span><i class="bi bi-calendar"></i> Dec 2024</span>
+              </div>
+              <h3>The Elite Sleep Protocol: How Top Performers Rest Better</h3>
+              <p>
+                Sleep is not a passive state — it's an active regeneration
+                process. Learn the exact rituals that world-class performers
+                use.
+              </p>
+              <a href="#" class="insight-link"
+                >Read Article <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+          <article class="insight-card glass-card">
+            <div class="insight-img">
+              <div
+                class="insight-placeholder"
+                style="background: linear-gradient(135deg, #78c6a3, #248277)"
+              >
+                <i class="bi bi-flower2"></i>
+              </div>
+              <div class="insight-category">Mindfulness</div>
+            </div>
+            <div class="insight-body">
+              <div class="insight-meta">
+                <span><i class="bi bi-clock"></i> 5 min read</span
+                ><span><i class="bi bi-calendar"></i> Nov 2024</span>
+              </div>
+              <h3>5 Mindfulness Practices That Actually Work in a Busy Life</h3>
+              <p>
+                Evidence-based techniques you can integrate into your day — no
+                hour-long retreats required. Just powerful, practical presence.
+              </p>
+              <a href="#" class="insight-link"
+                >Read Article <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book -->
+    <section class="book-section" id="book">
+      <div class="book-bg">
+        <div class="book-orb book-orb-1"></div>
+        <div class="book-orb book-orb-2"></div>
+      </div>
+      <div class="container">
+        <div class="book-grid">
+          <div class="book-left reveal-up">
+            <div class="section-tag">Begin Today</div>
+            <h2 class="section-heading">
+              Ready to Rewrite<br /><em>Your Story?</em>
+            </h2>
+            <p class="section-body">
+              Your transformation starts with one decision. Book a complimentary
+              discovery session with a Luminary expert and experience the
+              difference clarity makes.
+            </p>
+            <div class="book-trust">
+              <div class="trust-item">
+                <i class="bi bi-check-circle-fill"></i
+                ><span>Free 30-minute discovery call</span>
+              </div>
+              <div class="trust-item">
+                <i class="bi bi-check-circle-fill"></i
+                ><span>No commitment required</span>
+              </div>
+              <div class="trust-item">
+                <i class="bi bi-check-circle-fill"></i
+                ><span>Matched with your ideal coach</span>
+              </div>
+              <div class="trust-item">
+                <i class="bi bi-check-circle-fill"></i
+                ><span>100% confidential & private</span>
+              </div>
+            </div>
+          </div>
+          <div class="book-right reveal-up">
+            <div class="booking-form glass-card">
+              <h3>Book Your Free Session</h3>
+              <div class="form-group">
+                <label>Full Name</label
+                ><input
+                  type="text"
+                  id="bookName"
+                  placeholder="Your full name"
+                />
+              </div>
+              <div class="form-group">
+                <label>Email Address</label
+                ><input
+                  type="email"
+                  id="bookEmail"
+                  placeholder="your@email.com"
+                />
+              </div>
+              <div class="form-group">
+                <label>Primary Goal</label>
+                <select id="bookGoal">
+                  <option value="">Select your focus area</option>
+                  <option>Personal Growth & Clarity</option>
+                  <option>Anxiety & Stress Management</option>
+                  <option>Productivity & Performance</option>
+                  <option>Emotional Balance & Relationships</option>
+                  <option>Life Strategy & Purpose</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>What brings you here?</label
+                ><textarea
+                  id="bookMessage"
+                  placeholder="Share a little about your journey..."
+                  rows="3"
+                ></textarea>
+              </div>
+              <button class="btn btn-primary btn-full" id="bookBtn">
+                <span>Claim My Free Session</span
+                ><i class="bi bi-arrow-right-circle-fill"></i>
+              </button>
+              <p class="form-note">
+                <i class="bi bi-lock-fill"></i> Your information is 100% private
+                & secure.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="nav-logo footer-logo">
+              <img
+                src="images/luminary_logo_400x300 (1).png"
+                alt="Luminary Logo"
+                class="logo-img"
+              />
+            </a>
+            <p class="footer-tagline">
+              Elevating humanity one mind at a time. Your growth is our purpose.
+            </p>
+            <div class="footer-social">
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-twitter-x"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+              <a href="#"><i class="bi bi-youtube"></i></a>
+              <a href="#"><i class="bi bi-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Personal Coaching</a></li>
+              <li><a href="#">Mental Wellness</a></li>
+              <li><a href="#">Meditation</a></li>
+              <li><a href="#">Productivity</a></li>
+              <li><a href="#">Life Strategy</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Our Coaches</a></li>
+              <li><a href="#">Research</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Stay Connected</h4>
+            <p class="footer-newsletter-text">
+              Weekly wisdom delivered to your inbox.
+            </p>
+            <div class="footer-newsletter">
+              <input type="email" placeholder="your@email.com" /><button>
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+            <div class="footer-contact">
+              <a href="mailto:hello@luminary.com"
+                ><i class="bi bi-envelope-fill"></i> hello@luminary.com</a
+              >
+              <a href="tel:+1234567890"
+                ><i class="bi bi-telephone-fill"></i> +1 (234) 567-890</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Luminary. All rights reserved. Design by <a href="tel:+923215459190" style="color:var(--color-celadon-light);text-decoration:none;font-weight:600;">Waleed</a></p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a><a href="#">Terms of Service</a
+            ><a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
